@@ -163,4 +163,3 @@ Figure 3 above: RdBu diverging palette (red = fall, blue = rise), limits set to 
 - World Bank, World Development Indicators: Personal remittances received (% of GDP), `BX.TRF.PWKR.DT.GD.ZS` (raw file and metadata file from the course repository)
 - Natural Earth 1:110m country boundaries (`world_ne110.gpkg`, course repository)
 - `countries.csv` and `wdi_multi.csv` (course repository)
-# ECO346-A3-FA24-BED-024
